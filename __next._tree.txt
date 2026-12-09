@@ -1,6 +1,6 @@
 :HL["/wayfarers-library/_next/static/css/e68e696c3b86f1c7.css","style"]
-:HL["/wayfarers-library/_next/static/css/96dad1f468d1cf01.css","style"]
+:HL["/wayfarers-library/_next/static/css/da7f6a112863f187.css","style"]
 :HL["/wayfarers-library/fonts/noto-serif-sc-library.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/wayfarers-library/fonts/inter-regular-latin.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"J_ImLEjQsHaOvRis59oFA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"0ZY7jnXlDMIn5Iaf8YRA7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
